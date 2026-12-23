@@ -1,8 +1,17 @@
-Beyond Accuracy — reproduction code
-Code, data and results for the manuscript "Beyond Accuracy: A Multi-Axis Framework for
-Statistical Model Comparison, Calibration, and Explanation Stability in Medical Machine
-Learning" (M. Mohammed, Northern Technical University).
-Layout
+# Beyond Accuracy
+
+Reproduction code, data and results for a study of model comparison, probability calibration and SHAP stability across four medical datasets.
+
+**[Mazin Mohammed Hamid](https://orcid.org/0009-0009-5772-8434)** · Northern Technical University, Mosul, Iraq
+
+## How to cite the article
+
+Hamid, M. M. (2026). [Beyond Accuracy: A Multi-Axis Framework for Statistical Model Comparison, Calibration, and Explanation Stability in Medical Machine Learning](https://map.researchcommons.org/mjcsc/vol6/iss1/16/). *Mesopotamian Journal of Computer Science*, *6*(1), Article 16. [https://doi.org/10.68212/2958-6631.1085](https://doi.org/10.68212/2958-6631.1085)
+
+GitHub’s **Cite this repository** option provides the article reference in APA and BibTeX.
+
+## Layout
+
 All files are in the repository root (flat layout): data files, scripts (`*.py`), raw results (`*.csv`, `*.npz`, `*.json`), summary tables (`tbl_*.csv`) and figures (`fig*.png`).
 Data (SHA-256 in `SHA256SUMS`)
 File	Source	Notes
