@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+type: software
+title: "Beyond Accuracy: Reproduction code for medical machine learning model evaluation"
+message: "If you use this framework or its results, please cite the published article below."
+authors:
+  - family-names: Hamid
+    given-names: Mazin Mohammed
+    orcid: "https://orcid.org/0009-0009-5772-8434"
+repository-code: "https://github.com/mazinalswady-glitch/beyond-accuracy-medical-ml"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Hamid
+      given-names: Mazin Mohammed
+      orcid: "https://orcid.org/0009-0009-5772-8434"
+  title: "Beyond Accuracy: A Multi-Axis Framework for Statistical Model Comparison, Calibration, and Explanation Stability in Medical Machine Learning"
+  journal: "Mesopotamian Journal of Computer Science"
+  year: 2026
+  volume: 6
+  issue: 1
+  notes: "Article 16"
+  doi: "10.68212/2958-6631.1085"
+  url: "https://map.researchcommons.org/mjcsc/vol6/iss1/16/"
